@@ -1,0 +1,28 @@
+# Solaroft - SEO Robot Configuration
+# Allow all search engines to crawl the website
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.pdf$
+Disallow: /_sdk/
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Point to sitemap
+Sitemap: https://solaroft.com/sitemap.xml
+
+# Page crawl rate
+Request-rate: 1/10s
+
+# Stay-alive time
+Visit-time: 1600-1800
